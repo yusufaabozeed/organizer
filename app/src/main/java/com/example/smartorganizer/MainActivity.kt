@@ -133,7 +133,7 @@ class MainActivity : AppCompatActivity() {
         val categories = AppCategory.values()
         val titles = categories.map { it.titleAr }.toTypedArray()
         AlertDialog.Builder(this)
-            .setTitle("نقل "${app.label}" إلى قسم:")
+            .setTitle("نقل (${app.label}) إلى قسم:")
             .setItems(titles) { _, which ->
                 val chosen = categories[which]
                 app.category = chosen
